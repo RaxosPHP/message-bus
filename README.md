@@ -8,7 +8,7 @@
 
 Publish and consume serialized PHP messages through RabbitMQ queues.
 
-[Documentation](https://raxos.dev/message-bus/) | [Packagist](https://packagist.org/packages/raxos/message-bus) | [Raxos](https://github.com/basmilius/raxos)
+[Documentation](https://raxos.dev/message-bus/) | [Packagist](https://packagist.org/packages/raxos/message-bus) | [Raxos](https://github.com/RaxosPHP/workspace)
 
 - Durable queues, persistent delivery and five message-priority levels.
 - Explicit accepted-class lists for deserialization.
@@ -84,13 +84,13 @@ Create a connected `MessageBus` with your RabbitMQ host, port, username and pass
 Run this library's Pest suite from the Raxos workspace:
 
 ```sh
-git clone --recurse-submodules https://github.com/basmilius/raxos.git
+git clone --recurse-submodules https://github.com/RaxosPHP/workspace.git
 cd raxos
 composer install
 vendor/bin/pest --testsuite=message-bus
 ```
 
-See [Testing Raxos](https://github.com/basmilius/raxos/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
+See [Testing Raxos](https://github.com/RaxosPHP/workspace/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
 
 ## License
 
